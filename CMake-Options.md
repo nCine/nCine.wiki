@@ -63,13 +63,17 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   This option will build the Android version of the engine.
 
+  - `NCINE_NDK_ARCHITECTURES`
+
+    This is a CMake list of the target architectures when compiling for Android. Supported ones are `armeabi-v7a`, `arm64-v8a` and `x86_64`.
+
   - `NCINE_ASSEMBLE_APK`
 
     This option is only available when `NCINE_BUILD_ANDROID` is on. It will automatically assemble the Android APK invoking the Gradle executable, if it could be found.
 
-  - `NCINE_NDK_ARCHITECTURES`
+  - `NCINE_UNIVERSAL_APK`
 
-    This is a CMake list of the target architectures when compiling for Android. Supported ones are `armeabi-v7a`, `arm64-v8a` and `x86_64`.
+    This option is only available when `NCINE_BUILD_ANDROID` is on. It will configure the Gradle build script to assemble an additional APK that contains all ABIs specified in `NCINE_NDK_ARCHITECTURES`.
 
   - `NDK_DIR`
 
