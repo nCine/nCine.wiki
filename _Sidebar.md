@@ -1,8 +1,11 @@
 [[[https://github.com/nCine/nCine-data/blob/master/icons/icon144.png|alt="nCine logo"|width=144px|height=144px]]](https://ncine.github.io/)
 
-[Coding Standards](Coding-Standards)
-
-Build Instructions
+- [Getting Started](Getting-Started)
+  - [Getting Started with Lua](Getting-Started-with-Lua)
+  - [Getting Started with C++ (VS2022)](Getting-Started-with-C++-VS2022)
+  - [Getting Started with C++ (VSCode)](Getting-Started-with-C++-VSCode)
+  - [Getting Started with C++ (QtCreator)](Getting-Started-with-C++-QtCreator)
+- Build Instructions
   - [Build for Linux](Build-for-Linux)
   - [Build for Windows](Build-for-Windows)
   - [Build for macOS](Build-for-macOS)
@@ -10,5 +13,5 @@ Build Instructions
   - [Build for Emscripten](Build-for-Emscripten)
   - [Build a Developer Distribution](Build-a-Developer-Distribution)
   - [CMake Options](CMake-Options)
-
-[Samples](Samples)
+- [Samples](Samples)
+- [Coding Standards](Coding-Standards)
