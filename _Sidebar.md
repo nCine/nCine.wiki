@@ -11,8 +11,4 @@ Build Instructions
   - [Build a Developer Distribution](Build-a-Developer-Distribution)
   - [CMake Options](CMake-Options)
 
-[Video Tutorials](Video-Tutorials)
-  - [Transcript of video #1](Video-Transcript-1)
-  - [Transcript of video #2](Video-Transcript-2)
-
 [Samples](Samples)
