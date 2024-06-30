@@ -110,10 +110,15 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   This option enables the audio and the integration with the OpenAL library.
 
-- `NCINE_WITH_VORBIS`
+  - `NCINE_WITH_VORBIS`
 
-  This option enables the integration with the libogg and libvorbis libraries to allow Ogg Vorbis sound loading.
-  It is automatically disabled when `NCINE_WITH_AUDIO` is not enabled.
+    This option enables the integration with the libogg and libvorbis libraries to allow Ogg Vorbis sound loading.
+    It is automatically disabled when `NCINE_WITH_AUDIO` is not enabled.
+
+  - `NCINE_WITH_OPENAL_EXT`
+
+    This option enables the detection and activation of OpenAL extensions, such as EFX for rich sound effects.
+    It is automatically disabled when `NCINE_WITH_AUDIO` is not enabled.
 
 - `NCINE_WITH_LUA`
 
