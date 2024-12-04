@@ -53,3 +53,5 @@ If you want to run a different script, just open a command prompt or a shell and
 You can also put a script named `script.lua` in the `bin` directory, it will be loaded instead of the one in the `data/scripts` directory.
 
 For more information read the complete [nCine Lua Tutorial](https://ncine.github.io/Lua_Tutorial.html).
+
+If you are using [Visual Studio Code](Getting-Started-with-Lua-VSCode), read the linked article to learn how to setup the language server for autocomplete and type checking and the debugger.

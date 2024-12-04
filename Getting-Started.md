@@ -4,7 +4,7 @@ The straightforward way is to download a binary distribution, so you don't have 
 
 ## Contents
 1. <a href="#download">Download the nCine</a>
-  1. <a href="#download_mac">Download the nCine (macOS)</a>
+    - <a href="#download_mac">Download the nCine (macOS)</a>
 2. <a href="#use">Use the nCine</a>
 
 <a name="download" />
@@ -40,6 +40,22 @@ If you are on macOS, the branches will be [nCine-master-macos12-appleclang](http
 The first branch is for macOS 12 and Intel machines, while the second one is for macOS 14 and AppleSilicon machines.
 
 Both hosts a `.dmg` file that you can download and mount. Inside you will find and nCine application bundle that you can copy in the `Application` directory (for a system-wide installation) or wherever you want (for a portable experience).
+
+#### Security Warnings
+
+Depending on the macOS version, some security warning dialogs will pop up when you try to run the nCine application bundle.
+
+To prevent this from happening, open a terminal window and type one of the following commands.
+
+1. If the image is not mounted:
+```
+xattr -d com.apple.quarantine ~/Downloads/nCine*.dmg
+```
+
+2. If the application bundle has been already extracted and installed somewhere, for example in the Applications folder:
+```
+xattr -dr com.apple.quarantine /Applications/nCine.app
+```
 
 <a name="use" />
 

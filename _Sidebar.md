@@ -2,6 +2,7 @@
 
 - [Getting Started](Getting-Started)
   - [Getting Started with Lua](Getting-Started-with-Lua)
+  - [Getting Started with Lua (VSCode)](Getting-Started-with-Lua-VSCode)
   - [Getting Started with C++ (VS2022)](Getting-Started-with-C++-VS2022)
   - [Getting Started with C++ (VSCode)](Getting-Started-with-C++-VSCode)
   - [Getting Started with C++ (QtCreator)](Getting-Started-with-C++-QtCreator)
