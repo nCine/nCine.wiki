@@ -35,9 +35,9 @@ After the download is completed, you can extract the archive contents wherever y
 
 ### Download the nCine (macOS)
 
-If you are on macOS, the branches will be [nCine-master-macos12-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos12-appleclang) and [nCine-master-macos14-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos14-appleclang).
+If you are on macOS, the branches will be [nCine-master-macos13-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos13-appleclang) and [nCine-master-macos14-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos14-appleclang).
 
-The first branch is for macOS 12 and Intel machines, while the second one is for macOS 14 and AppleSilicon machines.
+The macOS 13 branch will only work on Intel machines, while the the macOS 14 one will only work on AppleSilicon machines. Choose according to your platform, as universal binaries are not currently supported.
 
 Both hosts a `.dmg` file that you can download and mount. Inside you will find and nCine application bundle that you can copy in the `Application` directory (for a system-wide installation) or wherever you want (for a portable experience).
 
