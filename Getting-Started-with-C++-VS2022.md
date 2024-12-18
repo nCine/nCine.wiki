@@ -63,3 +63,5 @@ To compile the game in Release you can add a new configuration in the CMake Sett
 ![Select a new CMake configuration](img/VS2022/Select_new_configuration.png)
 
 Now that you know how to configure and build the `ncPong` project, you can download the [ncTemplate](https://github.com/nCine/ncTemplate) and [ncTemplate-data](https://github.com/nCine/ncTemplate-data) repositories to start fresh with an empty template project.
+
+For more information about the C++ nCine API, please read the [Doxygen documentation](https://ncine.github.io/docs/master/).

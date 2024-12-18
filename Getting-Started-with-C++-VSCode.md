@@ -101,3 +101,5 @@ Once the build variant has been selected, CMake will be invoked to reconfigure t
 You can now build the project again to generate an executable compiled in release mode.
 
 Now that you know how to configure and build the `ncPong` project, you can download the [ncTemplate](https://github.com/nCine/ncTemplate) and [ncTemplate-data](https://github.com/nCine/ncTemplate-data) repositories to start fresh with an empty template project.
+
+For more information about the C++ nCine API, please read the [Doxygen documentation](https://ncine.github.io/docs/master/).
