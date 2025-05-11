@@ -6,6 +6,7 @@
   - [Getting Started with C++ (VS2022)](Getting-Started-with-C++-VS2022)
   - [Getting Started with C++ (VSCode)](Getting-Started-with-C++-VSCode)
   - [Getting Started with C++ (QtCreator)](Getting-Started-with-C++-QtCreator)
+  - [Getting Started with C++ (CLion)](Getting-Started-with-C++-CLion)
 - [Build Instructions](Build-Instructions)
   - [Build for Linux](Build-for-Linux)
   - [Build for Windows](Build-for-Windows)

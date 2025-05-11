@@ -63,6 +63,6 @@ xattr -dr com.apple.quarantine /Applications/nCine.app
 
 Now that you have nCine on your machine, it is time to start using it.
 
-You can script your games in [Lua](Getting-Started-with-Lua), or create native games using C++ with [Visual Studio 2022](Getting-Started-with-C++-VS2022), [Visual Studio Code](Getting-Started-with-C++-VSCode), or [Qt Creator](Getting-Started-with-C++-QtCreator).
+You can script your games in [Lua](Getting-Started-with-Lua), or create native games using C++ with [Visual Studio 2022](Getting-Started-with-C++-VS2022), [Visual Studio Code](Getting-Started-with-C++-VSCode), [Qt Creator](Getting-Started-with-C++-QtCreator), or [CLion](Getting-Started-with-C++-CLion).
 
 Please refer to the [Doxygen](https://ncine.github.io/docs/master/) (C++) or the [LDoc](https://ncine.github.io/docs/lua_master/) (Lua) documentation for more information about the nCine API.
