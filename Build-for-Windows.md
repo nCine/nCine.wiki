@@ -61,7 +61,7 @@ You can use the command line to invoke CMake and build on Windows with Visual St
 
 Just be careful to pass the correct generator and toolset when you configure a build:
 
-    cmake -G "Visual Studio 16 2019" -A x64 -S <dir> -B <dir>
+    cmake -G "Visual Studio 17 2022" -A x64 -S <dir> -B <dir>
 
 And specify the build configuration type when you start the building process:
 
