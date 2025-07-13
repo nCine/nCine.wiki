@@ -181,6 +181,24 @@ You can tweak the generation of nCine project files with the following CMake opt
 
     If the RenderDoc directory cannot be found automatically you can set its path with this variable.
 
+- `NCINE_WITH_CRASHPAD`
+
+  When this option is enabled the engine will feature an integration with [Google Crashpad](https://crashpad.chromium.org) for crash reporting.
+
+  - `Crashpad_ROOT`
+
+    Specifies the path to the Google Crashpad root directory.
+
+- `NCINE_DEBUGINFO`
+
+  Controls debug symbol extraction behavior for shared libraries and executables.
+  If this variable is set to `EXTRACT`, debug symbols will be extracted after building and put in a separate file.
+  If it is set to `INSTALL`, then the symbols will be extracted and installed along with the engine package.
+
+  - `DEBUGINFO_DIR`
+
+    The path where the extracted symbols will be placed. The default value is a `symbols` directory inside the build directory.
+
 - `NCINE_PREFERRED_BACKEND`
 
   This option specifies the preferred backend to use on desktop for input and window handling.
