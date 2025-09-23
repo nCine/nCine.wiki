@@ -199,11 +199,22 @@ You can set some environment variables before running an nCine application to ov
 
   `NCINE_APPCFG_AUDIO=1`
 
-- `NCINE_APPCFG_THREADS`
+- `NCINE_APPCFG_JOBSYSTEM`
 
-  Set this to `1` to enable the threading subsystem, or 0 to disable it.
+  Set this to `1` to enable the multi-threaded job system, or 0 to disable it.
 
-  `NCINE_APPCFG_THREADS=0`
+  `NCINE_APPCFG_JOBSYSTEM=1`
+
+- `NCINE_APPCFG_NUM_THREADS`
+
+  When the job system is enabled, this variable controls how many worker threads are created in the pool.
+  `0`: Automatically choose the number of worker threads based on the system (default value).
+  `1`: Use a special serial job system implementation. This class exposes the same API as the parallel version but runs all jobs on the main thread, with no worker threads or synchronization primitives.
+  It is useful for debugging and testing: you can confirm jobs work correctly without parallelism, measure their baseline execution time, and compare performance scaling against the multi-threaded version.
+  `N > 1`: Create exactly N-1 worker threads in addition to the main thread, which also participates in executing jobs.
+  For example, setting `NCINE_APPCFG_NUM_THREADS=2` creates one worker thread, and together with the main thread there are two threads processing jobs.
+
+  `NCINE_APPCFG_NUM_THREADS=0`
 
 - `NCINE_APPCFG_SCENEGRAPH`
 
