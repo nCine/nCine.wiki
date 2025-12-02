@@ -223,10 +223,6 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   This option enables the *AddressSanitizer* memory error detector of GCC and Clang compilers.
 
-- `NCINE_GCC_HARDENING`
-
-  This option enables the memory corruption mitigation methods of the GCC compiler.
-
 - `NCINE_DATA_DIR`
 
   This string should be set to the path of the directory containing the tests data files.
