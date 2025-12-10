@@ -128,6 +128,11 @@ You can tweak the generation of nCine project files with the following CMake opt
 
     This option enables the Lua scripting API.
 
+- `NCINE_WITH_SCENEGRAPH`
+
+  This option can be used to disable the compilation of the scenegraph code.
+  You will lose support for nodes, transformations, viewports, custom shaders, and render commands, but the library will be smaller.
+
 - `NCINE_WITH_ALLOCATORS`
 
   This option enables the custom memory allocators and the allocation manager.
