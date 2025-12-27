@@ -247,3 +247,7 @@ You can tweak the generation of nCine project files with the following CMake opt
 - `NCINE_STARTUP_TEST`
 
   This should be set to a valid target name of a test program. It will then become the startup project in Visual Studio.
+
+- `CMAKE_SKIP_RPATH` and `CMAKE_SKIP_INSTALL_RPATH`
+
+  On Linux you can enable one of these options to prevent CMake from adding a `RUNPATH` to installed binaries. The nCine install logic checks for this and will skip copying dependency libraries when creating a CPack package or running the install target. This is the recommended configuration when preparing a distro-native Linux or MinGW package.
