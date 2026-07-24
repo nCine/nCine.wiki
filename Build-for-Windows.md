@@ -84,7 +84,7 @@ For the nCine project to automatically find the dependencies and the data it is 
 In order to build the nCine library the following libraries need to be installed in the system:
 
 - `mingw-w64-x86_64-glew`
-- `mingw-w64-x86_64-glfw` or `mingw-w64-x86_64-SDL2`
+- `mingw-w64-x86_64-glfw`, `mingw-w64-x86_64-sdl2`, or `mingw-w64-x86_64-sdl3`
 - `mingw-w64-x86_64-libogg`
 - `mingw-w64-x86_64-libpng`
 - `mingw-w64-x86_64-libvorbis`

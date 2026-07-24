@@ -18,7 +18,7 @@ For example, if you download `nCine-master.zip` and extract it, you should renam
 ### Install the dependency libraries
 In order to build the nCine library the following libraries need to be installed in the system:
 
-- `glfw` or `sdl2`
+- `glfw`, `sdl2`, or `sdl3`
 - `libogg`
 - `libpng`
 - `libvorbis`
