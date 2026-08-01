@@ -100,11 +100,15 @@ You can tweak the generation of nCine project files with the following CMake opt
 
 - `NCINE_WITH_PNG`
 
-  This option enables the integration with the zlib and libpng libraries to allow PNG images loading.
+  This option enables the integration with the zlib and libpng libraries to allow PNG images loading and saving.
 
 - `NCINE_WITH_WEBP`
 
-  This option enables the integration with the libwebp library to allow WebP images loading.
+  This option enables the integration with the libwebp library to allow WebP images loading and saving.
+
+- `NCINE_WITH_QOI`
+
+  This option enables the loading and saving of images in the QOI format.
 
 - `NCINE_WITH_AUDIO`
 
@@ -207,9 +211,11 @@ You can tweak the generation of nCine project files with the following CMake opt
 - `NCINE_PREFERRED_BACKEND`
 
   This option specifies the preferred backend to use on desktop for input and window handling.
-  Possible values include `GLFW`, `SDL2`, `SDL3`, and `QT5`.
+  Possible values include `GLFW`, `SDL2`, `SDL3`, `QT5`, and `QT6`.
 
   If you choose `QT5` don't forget to define `Qt5_DIR` and optionally `Qt5Gamepad_DIR` for CMake to find the required libraries.
+
+  If you choose `QT6` don't forget to define `Qt6_DIR` and optionally `Qt5Gamepad_DIR` for CMake to find the required libraries.
 
 - `NCINE_EMSCRIPTEN_THREADS`
 
