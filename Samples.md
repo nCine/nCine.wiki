@@ -1,21 +1,37 @@
-Probably the easiest way to start understading how to use the nCine API is through the sample sources installed alongside the project.
+Probably the easiest way to start understanding how to use the nCine API is through the sample sources installed alongside the project.
 
 The samples are all prefixed with `apptest_`, they open a window, use input and events and they are all linked to a common `ncine_main` static library that implements a `main()` function to set things up.
 
 ## List of samples
 
+- `apptest_allocators`:
+  A test showing the custom memory allocators and their statistics with a Dear ImGui UI
 - `apptest_anchor`:
   A test showing different kind of sprites and let you change their properties with a Dear ImGui UI
 - `apptest_animsprites`:
   A test showing an animated sprite walking around the screen that you can control with different input devices
 - `apptest_audio`:
   A test playing a sound and a background music and that you can control with the keyboard
+- `apptest_bunnymark`:
+  A BunnyMark benchmark, based on the OpenFL one, to stress test sprite rendering
 - `apptest_camera`:
   A test showing plenty of moving sprites on the screen and with a free camera that you can zoom, pan and rotate with different input devices
+- `apptest_clones`:
+  A test showing how to clone sprites, animated sprites and mesh sprites
+- `apptest_crash`:
+  A test that deliberately crashes the application, to try out the crash reporting integration
+- `apptest_filebrowser`:
+  A test showing a file browser built with Dear ImGui
 - `apptest_font`:
   A test showing various font rendering examples with different settings for kerning, color and typeface
+- `apptest_gui`:
+  A test showing the Dear ImGui and Nuklear integrations
+- `apptest_jobsystem`:
+  A test showing the job system and its per-worker statistics
 - `apptest_joystick`:
   A test that shows on screen every value for joystick axes and buttons, with an additional visual feedback
+- `apptest_loading`:
+  A test about loading resources, including from non-existent files
 - `apptest_lua`:
   A test that shows how the whole game can be implemented with Lua scripts. In this case through `scripts/script.lua`.
 - `apptest_luareload`:
@@ -30,14 +46,18 @@ The samples are all prefixed with `apptest_`, they open a window, use input and 
   A test that shows how to use a particle system. You can move the emitter around with different input devices
 - `apptest_rotozoom`:
   A test rendering many rotating sprites on screen with a common dummy parent that is also rotating and zooming
-- `apptest_scene`:
-  A test rendering some bouncing sprites on screen
+- `apptest_scaling`:
+  A test about window scaling, resolution and fullscreen on different monitors
+- `apptest_shaders`:
+  A test showing custom shaders applied to sprites
 - `apptest_simdbench`:
   A benchmark application for SIMD operations that uses Dear ImGui for the UI and Lua for loading and saving.
 - `apptest_sinescroller`:
   A small homage to the classic demoscene sine scroller demos. :)
 - `apptest_texformats`:
   A test about texture loading and MIP maps. You can change the texture and the MIP level with different input devices
+- `apptest_viewports`:
+  A test showing viewports and cameras, with the possibility to save their contents as images
 
 # Understand the basics
 

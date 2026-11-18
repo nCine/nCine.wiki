@@ -37,9 +37,9 @@ After the download is completed, you can extract the archive contents wherever y
 
 If you are on macOS, the branches will be [nCine-master-macos13-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos13-appleclang) and [nCine-master-macos15-appleclang](https://github.com/nCine/nCine-artifacts/tree/nCine-master-macos15-appleclang).
 
-The macOS 13 branch will only work on Intel machines, while the the macOS 15 one will only work on AppleSilicon machines. Choose according to your platform, as universal binaries are not currently supported.
+The macOS 13 branch will only work on Intel machines, while the macOS 15 one will only work on AppleSilicon machines. Choose according to your platform, as universal binaries are not currently supported.
 
-Both hosts a `.dmg` file that you can download and mount. Inside you will find and nCine application bundle that you can copy in the `Application` directory (for a system-wide installation) or wherever you want (for a portable experience).
+Both host a `.dmg` file that you can download and mount. Inside you will find an nCine application bundle that you can copy in the `Application` directory (for a system-wide installation) or wherever you want (for a portable experience).
 
 #### Security Warnings
 

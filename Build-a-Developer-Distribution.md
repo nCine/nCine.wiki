@@ -1,6 +1,7 @@
 > **Note**: You can also [download](https://ncine.github.io/download) binaries or automate the compilation with [ncline](https://github.com/nCine/ncline).
 
 nCine can be built with preset options to make a developer distribution. This type of build is very useful on Windows and macOS, where an installer can be created for the user to develop with the nCine.
+The preset also enables the Android version of the engine, for all of its supported architectures (`armeabi-v7a`, `arm64-v8a`, and `x86_64`).
 
 For this to work there are some additional requirements:
 
@@ -31,7 +32,7 @@ You can do that in the CMake-GUI on Windows or with the terminal on macOS:
 
 Now either open the `nCine.sln` file for Visual Studio or use `cmake --build <dir>` on macOS to compile as usual.
 
-This time Doxygen will be invoked in order to build the documentation.
+The preset does not build the documentation by default. If you have Doxygen installed and want the API documentation to be included in the distribution, also set `NCINE_BUILD_DOCUMENTATION` to `ON`.
 
 ### Build the installer
 To create the installer build the `PACKAGE` target on Visual Studio and have NSIS create the installer while on macOS invoke `cmake --build <dir> --target PACKAGE` to create a compressed DMG image.

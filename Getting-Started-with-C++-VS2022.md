@@ -50,7 +50,7 @@ At this point, CMake should automatically restart and generate the project.
 
 Press `F7` or select _Build All_ from the _Build_ menu to compile the ncPong game.
 
-![Build All succedeed](img/VS2022/BuildAll_succeeded.png)
+![Build All succeeded](img/VS2022/BuildAll_succeeded.png)
 
 By default, the project will be compiled in Debug, so that we can set breakpoints and debug it by pressing `F5` or by selecting _Start Debugging_ from the _Debug_ menu.
 

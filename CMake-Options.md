@@ -2,8 +2,8 @@ You can tweak the generation of nCine project files with the following CMake opt
 
 - `NCINE_OPTIONS_PRESETS`
 
-  If this variable is set all the following options and variables will be set accordingly in order to produce a binary only or a developer distribution of the nCine.
-  The only two allowed values are "*BinDist*" and "*DevDist*" respectively.
+  If this variable is set all the following options and variables will be set accordingly in order to produce a specific kind of build of the nCine.
+  The allowed values are "*Default*" (no presets), "*BinDist*" (binary distribution), "*DevDist*" (developer distribution), "*LuaDist*" (Lua only distribution), "*UnitTests*" and "*Benchmarks*".
 
 - `NCINE_BUILD_TESTS`
 
@@ -87,7 +87,16 @@ You can tweak the generation of nCine project files with the following CMake opt
 - `NCINE_WITH_THREADS`
 
   This option enables the support for the system agnostic threads API.
-  On Emscripten the Pthreads support is disabled by default as it is in a prototyping stage.
+  On Emscripten this option enables the Pthreads support and it is disabled by default, as it is in a prototyping stage.
+  It might slow down code execution if WebAssembly is disabled in the compilation scripts.
+
+  - `NCINE_WITH_JOBSYSTEM`
+
+    This option enables the multi-threaded job system. It is only available when `NCINE_WITH_THREADS` is enabled.
+
+- `NCINE_WITH_OPFS`
+
+  This option is only available on Emscripten. It enables persistent storage through the Origin Private File System.
 
 - `NCINE_WITH_GLEW`
 
@@ -147,7 +156,7 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   - `NCINE_OVERRIDE_NEW`
 
-    With this option the global `operator new` and `operator delete` will be overriden to use the custom memory allocator.
+    With this option the global `operator new` and `operator delete` will be overridden to use the custom memory allocator.
 
   - `NCINE_USE_FREELIST`
 
@@ -156,7 +165,7 @@ You can tweak the generation of nCine project files with the following CMake opt
   - `NCINE_FREELIST_BUFFER`
 
     This variable will hold the size in bytes of the buffer used by the FreeList allocator.
-    The default size is 32 MiB.
+    The default size is 64 MiB.
 
 - `NCINE_WITH_IMGUI`
 
@@ -198,6 +207,10 @@ You can tweak the generation of nCine project files with the following CMake opt
 
     Specifies the path to the Google Crashpad root directory.
 
+  - `CRASHPAD_ANDROID_DIR`
+
+    Specifies the path to the Google Crashpad directory for Android.
+
 - `NCINE_DEBUGINFO`
 
   Controls debug symbol extraction behavior for shared libraries and executables.
@@ -215,12 +228,7 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   If you choose `QT5` don't forget to define `Qt5_DIR` and optionally `Qt5Gamepad_DIR` for CMake to find the required libraries.
 
-  If you choose `QT6` don't forget to define `Qt6_DIR` and optionally `Qt5Gamepad_DIR` for CMake to find the required libraries.
-
-- `NCINE_EMSCRIPTEN_THREADS`
-
-  This options enables the Emscripten Pthreads support by setting both `USE_PTHREADS` and `WASM_MEM_MAX` compiler and linker options.
-  It might slow down code execution if WebAssembly is disabled in the compilation scripts.
+  If you choose `QT6` don't forget to define `Qt6_DIR` for CMake to find the required libraries.
 
 - `NCINE_TESTS_DATA_DIR`
 
@@ -234,9 +242,21 @@ You can tweak the generation of nCine project files with the following CMake opt
 
   This option enables the *AddressSanitizer* memory error detector of GCC and Clang compilers.
 
+- `NCINE_UNDEFINED_SANITIZER`
+
+  This option enables the *UndefinedBehaviorSanitizer* detector of GCC and Clang compilers.
+
+- `NCINE_THREAD_SANITIZER`
+
+  This option enables the *ThreadSanitizer* detector of GCC and Clang compilers.
+
 - `NCINE_DATA_DIR`
 
-  This string should be set to the path of the directory containing the tests data files.
+  This string should be set to the path of the directory containing the engine data files (`nCine-data`).
+
+- `NCINE_ICONS_DIR`
+
+  This string should be set to the path of the directory containing the engine icons. The default is the `icons` directory inside the `nCine-data` one.
 
 - `EXTERNAL_ANDROID_DIR`
 

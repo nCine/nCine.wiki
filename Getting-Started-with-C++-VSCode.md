@@ -33,7 +33,7 @@ The same can be achieved with the _Open Folder…_ entry in the _File_ menu.
 ![Open Folder menu](img/VSCode/OpenFolder_Menu.png)
 
 A new window requester will open now with the option to trust the authors of the files in the `ncPong` folder.
-For the CMake support extensions to work you need the grant the permission by clicking the "_Yes, I trust the authors_" button.
+For the CMake support extensions to work you need to grant the permission by clicking the "_Yes, I trust the authors_" button.
 
 ![Trust the authors](img/VSCode/TrustAuthors.png)
 
